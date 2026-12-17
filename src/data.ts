@@ -48,14 +48,6 @@ export const projetos: Projeto[] = [
     url: "https://halls499.github.io/QuizMania/",
   },
   {
-    titulo: "Site da Turma de Desenvolvimento de Sistemas (2024–2026)",
-    tag: "Site · Educação",
-    descricao:
-      "Site desenvolvido para organizar e disponibilizar atividades, conteúdos e materiais produzidos pela turma de Desenvolvimento de Sistemas ao longo do curso. O projeto tem como objetivo centralizar informações acadêmicas e facilitar o acesso aos trabalhos realizados durante o período letivo.",
-    url: "https://halls499.github.io/1DS/",
-    destaque: true,
-  },
-  {
     titulo: "SuporTec",
     tag: "SaaS B2B",
     descricao:
